@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mercari Fee Calculator — 10% Seller Fee + 3.6% Buyer Fee (2026)</title><meta name="description" content="Mercari charges sellers a flat 10% on item price plus buyer-paid shipping, and buyers 3.6%. Calculate exactly what you keep on every sale.">
+<link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<meta property="og:title" content="Mercari Fee Calculator — 10% Seller Fee + 3.6% Buyer Fee (2026)"><meta property="og:description" content="Mercari charges sellers a flat 10% on item price plus buyer-paid shipping, and buyers 3.6%. Calculate exactly what you keep on every sale.">
+<meta property="og:type" content="website"><meta property="og:image" content="/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');window.FEE_CFG={"type": "mercari"};</script>
+</head><body>
+<header><div class="nav"><a class="brand" href="index.html"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 6h20l16 16-20 20L6 26z" fill="#1d3557"/><circle cx="15" cy="15" r="4" fill="#f6f1e7"/><text x="27" y="36" font-size="19" font-weight="800" fill="#c0392b" font-family="Georgia,serif">%</text></svg>Seller Fee Receipts</a><nav><a href="index.html" class="">eBay fees</a><a href="shopify-fee-calculator.html" class="">Shopify fees</a><a href="poshmark-fee-calculator.html" class="">Poshmark fees</a><a href="mercari-fee-calculator.html" class="on">Mercari fees</a></nav></div></header>
+<main>
+<div class="hero"><div>
+<span class="kicker">Mercari seller fees</span><h1>Mercari Fee Calculator</h1>
+<p class="answer">Mercari charges sellers a flat <b>10%</b> selling fee on the item price plus buyer-paid shipping, and buyers a <b>3.6%</b> Buyer Protection fee, with free listings and no extra processing fee.</p>
+<p class="src">Rates checked December 15, 2026 against the official source: <a href="https://www.mercari.com/us/help_center/article/169" rel="noopener">Mercari Help — Fees on Mercari</a>. Unofficial calculator — not affiliated with the platform.</p>
+
+</div>
+<div class="receipt"><span class="stamp">MERCARI · 10%</span><h2>Fee receipt</h2>
+<div class="row"><div><label for="price">Item price ($)</label><input id="price" type="number" min="0" step="0.01" value="40"></div><div><label for="ship">Buyer-paid shipping ($)</label><input id="ship" type="number" min="0" step="0.01" value="7"></div></div><label for="cost">Your item cost ($) — optional</label><input id="cost" type="number" min="0" step="0.01" value="15">
+<button type="button" onclick="calc()">Calculate my fees</button>
+<div class="out" id="out"></div>
+</div></div>
+<section><h2 class="sec">Official fee table</h2><table><tr><th>Fee</th><th>Rate</th><th>Paid by</th></tr>
+<tr><td>Selling fee</td><td class="num">10% of item price + buyer-paid shipping</td><td>Seller</td></tr>
+<tr><td>Buyer Protection fee</td><td class="num">3.6% of item price + buyer-paid shipping</td><td>Buyer</td></tr>
+<tr><td>Listing</td><td class="num">Free</td><td>—</td></tr>
+<tr><td>Payment processing</td><td class="num">No additional fee</td><td>—</td></tr></table>
+<p class="src">Fee structure effective January 6, 2025. Source: <a href="https://www.mercari.com/us/help_center/article/169" rel="noopener">Mercari Help — Fees on Mercari</a>.</p></section>
+<section class="faq"><h2 class="sec">Questions sellers ask</h2><h3>How much does Mercari take from a $40 sale?</h3><p>The seller fee is 10% of the item price plus buyer-paid shipping. On a $40 item with $7 buyer-paid shipping, the fee is $4.70 and you keep $42.30 before your item cost.</p>
+<h3>What does the buyer pay on top?</h3><p>Buyers pay a 3.6% Buyer Protection fee on the item price plus buyer-paid shipping. It does not come out of your earnings, but it does raise the buyer's total.</p></section>
+<section><h2 class="sec">Other marketplace fee calculators</h2><div class="cards"><a class="card" href="index.html"><h3>eBay fee calculator</h3><p>13.6% + $0.40 in most categories</p></a><a class="card" href="shopify-fee-calculator.html"><h3>Shopify fee calculator</h3><p>2.9% + 30¢ on the Basic plan</p></a><a class="card" href="poshmark-fee-calculator.html"><h3>Poshmark fee calculator</h3><p>$2.95 under $15, then 20%</p></a></div></section>
+</main>
+<footer><div class="in"><span>Unofficial fee calculators. Rates checked December 15, 2026; always confirm on the platform before pricing.</span>
+<a href="privacy.html">Privacy</a><a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a></div></footer>
+<script src="/assets/app.js"></script></body></html>
