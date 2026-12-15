@@ -29,5 +29,5 @@ export default function middleware(request, event) {
 }
 
 export const config = {
-  matcher: ['/', '/index.html', '/shopify-fee-calculator.html', '/poshmark-fee-calculator.html', '/mercari-fee-calculator.html', '/llms.txt', '/robots.txt', '/sitemap.xml'],
+  matcher: ['/', '/index.html', '/shopify-fee-calculator.html', '/poshmark-fee-calculator.html', '/mercari-fee-calculator.html', '/ebay-fees-on-100-item.html', '/llms.txt', '/robots.txt', '/sitemap.xml'],
 };
