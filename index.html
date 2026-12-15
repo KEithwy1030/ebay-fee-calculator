@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>eBay Fee Calculator — Final Value Fees by Category (2026)</title><meta name="description" content="eBay charges 13.6% + $0.40 per order in most categories. Calculate final value fees by category, including shipping, and see exactly what you keep.">
+<link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<meta property="og:title" content="eBay Fee Calculator — Final Value Fees by Category (2026)"><meta property="og:description" content="eBay charges 13.6% + $0.40 per order in most categories. Calculate final value fees by category, including shipping, and see exactly what you keep.">
+<meta property="og:type" content="website"><meta property="og:image" content="/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');window.FEE_CFG={"type": "ebay"};</script>
+</head><body>
+<header><div class="nav"><a class="brand" href="index.html"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 6h20l16 16-20 20L6 26z" fill="#1d3557"/><circle cx="15" cy="15" r="4" fill="#f6f1e7"/><text x="27" y="36" font-size="19" font-weight="800" fill="#c0392b" font-family="Georgia,serif">%</text></svg>Seller Fee Receipts</a><nav><a href="index.html" class="on">eBay fees</a><a href="shopify-fee-calculator.html" class="">Shopify fees</a><a href="poshmark-fee-calculator.html" class="">Poshmark fees</a><a href="mercari-fee-calculator.html" class="">Mercari fees</a></nav></div></header>
+<main>
+<div class="hero"><div>
+<span class="kicker">eBay seller fees</span><h1>eBay Fee Calculator</h1>
+<p class="answer">eBay charges <b>13.6% + $0.40 per order</b> in most categories ($0.30 per order on sales of $10 or less), calculated on the total amount of the sale including shipping and sales tax.</p>
+<p class="src">Rates checked December 15, 2026 against the official source: <a href="https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees" rel="noopener">eBay Seller Center — Seller fees</a>. Unofficial calculator — not affiliated with the platform.</p>
+
+</div>
+<div class="receipt"><span class="stamp">EBAY · 13.6%</span><h2>Fee receipt</h2>
+<label for="cat">Category</label><select id="cat"><option value="13.6" selected>Most categories — 13.6%</option><option value="15.3">Books, Movies &amp; TV, Music — 15.3%</option><option value="13.25">Coins &amp; Paper Money / Trading Cards — 13.25%</option><option value="15" data-cap="5000" data-over="9">Jewelry &amp; Watches (most) — 15%</option><option value="15" data-cap="2000" data-over="9">Women's Bags &amp; Handbags — 15%</option><option value="6.7">Guitars &amp; Basses — 6.7%</option><option value="8" data-noper="1" data-cap="999999">Sneakers over $150 — 8%, no per-order fee</option></select><div class="row"><div><label for="price">Item price ($)</label><input id="price" type="number" min="0" step="0.01" value="50"></div><div><label for="ship">Shipping charged to buyer ($)</label><input id="ship" type="number" min="0" step="0.01" value="5"></div></div><label for="cost">Your item cost ($) — optional</label><input id="cost" type="number" min="0" step="0.01" value="20">
+<button type="button" onclick="calc()">Calculate my fees</button>
+<div class="out" id="out"></div>
+</div></div>
+<section><h2 class="sec">Official fee table</h2><table><tr><th>Category</th><th>Final value fee</th><th>Per-order fee</th></tr>
+<tr><td>Most categories</td><td class="num">13.6% up to $7,500, then 2.35%</td><td class="num">$0.40 ($0.30 if $10 or less)</td></tr>
+<tr><td>Books &amp; Magazines, Movies &amp; TV, Music</td><td class="num">15.3% up to $7,500, then 2.35%</td><td class="num">$0.40 / $0.30</td></tr>
+<tr><td>Coins &amp; Paper Money, Trading Cards</td><td class="num">13.25% up to $7,500, then 2.35%</td><td class="num">$0.40 / $0.30</td></tr>
+<tr><td>Jewelry &amp; Watches (most)</td><td class="num">15% up to $5,000, then 9%</td><td class="num">$0.40 / $0.30</td></tr>
+<tr><td>Women's Bags &amp; Handbags</td><td class="num">15% up to $2,000, then 9%</td><td class="num">$0.40 / $0.30</td></tr>
+<tr><td>Guitars &amp; Basses</td><td class="num">6.7% up to $7,500, then 2.35%</td><td class="num">$0.40 / $0.30</td></tr>
+<tr><td>Sneakers over $150</td><td class="num">8%</td><td class="num">none</td></tr>
+<tr><td>Insertion fee</td><td class="num">First 250 listings/month free, then $0.35</td><td class="num">—</td></tr></table>
+<p class="src">The fee is charged on the total amount of the sale: item price + shipping collected from the buyer + sales tax and other applicable charges. Source: <a href="https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees" rel="noopener">eBay Seller Center — Seller fees</a>.</p></section>
+<section class="faq"><h2 class="sec">Questions sellers ask</h2><h3>How much does eBay take from a $50 sale?</h3><p>In most categories: 13.6% of the total amount of the sale plus $0.40 per order. On a $50 item with $5 shipping that is $7.88 in fees, so you keep $47.12 before your item cost and postage.</p>
+<h3>Does eBay charge fees on shipping?</h3><p>Yes. The final value fee percentage applies to the total amount of the sale, which includes shipping costs collected from the buyer and sales tax.</p>
+<h3>Is there a separate payment processing fee?</h3><p>No. eBay charges one final value fee when the item sells; there is no third-party payment processing fee on top.</p></section>
+<section><h2 class="sec">Other marketplace fee calculators</h2><div class="cards"><a class="card" href="shopify-fee-calculator.html"><h3>Shopify fee calculator</h3><p>2.9% + 30¢ on the Basic plan</p></a><a class="card" href="poshmark-fee-calculator.html"><h3>Poshmark fee calculator</h3><p>$2.95 under $15, then 20%</p></a><a class="card" href="mercari-fee-calculator.html"><h3>Mercari fee calculator</h3><p>10% seller fee, 3.6% buyer fee</p></a></div></section>
+</main>
+<footer><div class="in"><span>Unofficial fee calculators. Rates checked December 15, 2026; always confirm on the platform before pricing.</span>
+<a href="privacy.html">Privacy</a><a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a></div></footer>
+<script src="/assets/app.js"></script></body></html>
