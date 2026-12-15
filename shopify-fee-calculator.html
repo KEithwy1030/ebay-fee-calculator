@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shopify Fee Calculator — Card Processing Fees by Plan (2026)</title><meta name="description" content="Shopify Payments charges 2.9% + 30¢ per online order on the Basic plan. Calculate processing fees for Basic, Grow and Advanced and see what you keep.">
+<link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<meta property="og:title" content="Shopify Fee Calculator — Card Processing Fees by Plan (2026)"><meta property="og:description" content="Shopify Payments charges 2.9% + 30¢ per online order on the Basic plan. Calculate processing fees for Basic, Grow and Advanced and see what you keep.">
+<meta property="og:type" content="website"><meta property="og:image" content="/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');window.FEE_CFG={"type": "shopify"};</script>
+</head><body>
+<header><div class="nav"><a class="brand" href="index.html"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 6h20l16 16-20 20L6 26z" fill="#1d3557"/><circle cx="15" cy="15" r="4" fill="#f6f1e7"/><text x="27" y="36" font-size="19" font-weight="800" fill="#c0392b" font-family="Georgia,serif">%</text></svg>Seller Fee Receipts</a><nav><a href="index.html" class="">eBay fees</a><a href="shopify-fee-calculator.html" class="on">Shopify fees</a><a href="poshmark-fee-calculator.html" class="">Poshmark fees</a><a href="mercari-fee-calculator.html" class="">Mercari fees</a></nav></div></header>
+<main>
+<div class="hero"><div>
+<span class="kicker">Shopify Payments fees</span><h1>Shopify Fee Calculator</h1>
+<p class="answer">Shopify Payments charges <b>2.9% + 30¢</b> per online order on the Basic plan in the US (Grow 2.7% + 30¢, Advanced 2.5% + 30¢), with no extra transaction fee when Shopify Payments is your provider.</p>
+<p class="src">Rates checked December 15, 2026 against the official source: <a href="https://www.shopify.com/pricing" rel="noopener">Shopify pricing</a>. Unofficial calculator — not affiliated with the platform.</p>
+
+</div>
+<div class="receipt"><span class="stamp">SHOPIFY · 2.9%</span><h2>Fee receipt</h2>
+<label for="cat">Shopify plan (online standard cards, US)</label><select id="cat"><option value="2.9" selected>Basic — 2.9% + 30¢</option><option value="2.7">Grow — 2.7% + 30¢</option><option value="2.5">Advanced — 2.5% + 30¢</option><option value="3.5">Premium cards (Basic) — 3.5% + 30¢</option></select><div class="row"><div><label for="price">Order total ($)</label><input id="price" type="number" min="0" step="0.01" value="100"></div><div><label for="cost">Your product cost ($) — optional</label><input id="cost" type="number" min="0" step="0.01" value="40"></div></div><label style="font-weight:400"><input id="third" type="checkbox" style="width:auto"> I use a third-party payment provider (adds 2% on Basic)</label>
+<button type="button" onclick="calc()">Calculate my fees</button>
+<div class="out" id="out"></div>
+</div></div>
+<section><h2 class="sec">Official fee table</h2><table><tr><th>Plan</th><th>Online standard cards</th><th>In-person</th></tr>
+<tr><td>Basic</td><td class="num">2.9% + 30¢</td><td class="num">2.6% + 10¢</td></tr>
+<tr><td>Grow</td><td class="num">2.7% + 30¢</td><td class="num">2.5% + 10¢</td></tr>
+<tr><td>Advanced</td><td class="num">2.5% + 30¢</td><td class="num">2.4% + 10¢</td></tr>
+<tr><td>Premium cards (Basic)</td><td class="num">3.5% + 30¢</td><td class="num">—</td></tr>
+<tr><td>Third-party provider transaction fee (Basic)</td><td class="num">2%</td><td class="num">—</td></tr></table>
+<p class="src">US rates. Shopify Payments has no extra transaction fee when it is your payment provider; your plan subscription is separate. Source: <a href="https://www.shopify.com/pricing" rel="noopener">Shopify pricing</a>.</p></section>
+<section class="faq"><h2 class="sec">Questions sellers ask</h2><h3>How much does Shopify take from a $100 sale?</h3><p>On the Basic plan with Shopify Payments, a $100 online standard-card order costs 2.9% + 30¢ = $3.20, so you keep $96.80 before product costs and your monthly plan.</p>
+<h3>Does Shopify charge a transaction fee on top?</h3><p>Not when you use Shopify Payments. If you use a third-party payment provider instead, Shopify adds a transaction fee — 2% on the Basic plan — on top of that provider's own processing rate.</p></section>
+<section><h2 class="sec">Other marketplace fee calculators</h2><div class="cards"><a class="card" href="index.html"><h3>eBay fee calculator</h3><p>13.6% + $0.40 in most categories</p></a><a class="card" href="poshmark-fee-calculator.html"><h3>Poshmark fee calculator</h3><p>$2.95 under $15, then 20%</p></a><a class="card" href="mercari-fee-calculator.html"><h3>Mercari fee calculator</h3><p>10% seller fee, 3.6% buyer fee</p></a></div></section>
+</main>
+<footer><div class="in"><span>Unofficial fee calculators. Rates checked December 15, 2026; always confirm on the platform before pricing.</span>
+<a href="privacy.html">Privacy</a><a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a></div></footer>
+<script src="/assets/app.js"></script></body></html>
