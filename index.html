@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>eBay Fee Calculator — Final Value Fees by Category (2026)</title><link rel="canonical" href="https://ebay-fee-calculator-xi.vercel.app/"><meta name="description" content="eBay charges 13.6% + $0.40 per order in most categories. Calculate final value fees by category, including shipping, and see exactly what you keep.">
-<link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<link rel="icon" href="/favicon.ico"><link rel="preload" as="image" href="/assets/seller-shelf.webp"><link rel="apple-touch-icon" href="/assets/favicon-180.png">
 <meta property="og:title" content="eBay Fee Calculator — Final Value Fees by Category (2026)"><meta property="og:description" content="eBay charges 13.6% + $0.40 per order in most categories. Calculate final value fees by category, including shipping, and see exactly what you keep.">
 <meta property="og:type" content="website"><meta property="og:image" content="/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,19 +18,19 @@
 a{color:var(--cobalt)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 header{background:#fff;border-bottom:3px solid var(--cobalt)}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 0;flex-wrap:wrap}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:13px;padding-bottom:13px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
 .brand .tagico{background:var(--tag);border:2px solid var(--ink);border-radius:4px 12px 12px 4px;padding:2px 10px 2px 14px;position:relative;font-size:16px}
 .brand .tagico::before{content:"";position:absolute;left:4px;top:50%;width:5px;height:5px;border:2px solid var(--ink);border-radius:50%;transform:translateY(-50%);background:#fff}
 nav{display:flex;gap:16px;font-size:14px;font-weight:600;flex-wrap:wrap}
 nav a{color:var(--muted);text-decoration:none}nav a.on{color:var(--cobalt);border-bottom:3px solid var(--tag)}
-main{padding:30px 0 120px}
+main{padding:22px 0 120px}
 .kicker{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cobalt)}
 h1{font-size:clamp(34px,5.4vw,54px);font-weight:900;letter-spacing:-.02em;line-height:1.04;margin:6px 0 10px}
 .answer{font-size:18.5px;max-width:820px;margin:0}
 .answer b{background:var(--tag);padding:0 7px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .src{color:var(--muted);font-size:13.5px;margin:10px 0 0}
-.shelf{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-top:26px;overflow:hidden;box-shadow:0 8px 28px rgba(20,40,70,.07)}
+.shelf{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-top:18px;overflow:hidden;box-shadow:0 8px 28px rgba(20,40,70,.07)}
 .ledger-row{display:grid;grid-template-columns:1fr auto;gap:8px 26px;align-items:center;padding:18px 24px;border-bottom:1px solid var(--line)}
 .ledger-row:last-child{border-bottom:0}
 .keep-row{background:var(--cobalt);color:#fff}
@@ -71,7 +71,8 @@ input:focus{outline:3px solid #cfe0ff;border-color:var(--cobalt)}
 .dot.sel{width:27px;height:27px;background:var(--tag);border-color:var(--ink);z-index:2}
 .dot.sel span{color:var(--ink);font-size:14px;bottom:32px}
 .dot.hi span{bottom:44px}
-.share{width:100%;padding:15px;border:0;border-radius:9px;background:var(--ink);color:#fff;font:inherit;font-weight:800;font-size:16.5px;cursor:pointer}
+.share{width:100%;padding:15px;border:0;border-radius:9px;background:var(--cobalt);color:#fff;font:inherit;font-weight:800;font-size:16.5px;cursor:pointer}
+.share:hover{background:var(--cobalt-d)}
 section{margin-top:44px}
 table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-variant-numeric:tabular-nums}
 th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
@@ -86,26 +87,93 @@ tr.selrow td{background:#fff6cf}
 footer{border-top:1px solid var(--line);padding:26px 0 110px;color:var(--muted);font-size:13.5px}
 footer .labs{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
 footer .labs a{background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:5px 11px;text-decoration:none;color:var(--ink);font-size:12.5px;font-weight:700}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+.hero>*{min-width:0}.labelwall{min-width:0}.thumb{min-width:0}
+html,body{overflow-x:hidden}
+.labelwall{background:#fff;border:1px solid var(--line);border-top:5px solid var(--cobalt);border-radius:10px;box-shadow:0 8px 28px rgba(20,40,70,.10);padding:16px 18px 14px;background-image:linear-gradient(180deg,transparent 0,transparent calc(100% - 1px),var(--line) 100%);background-size:100% 100%}
+.lw-head{display:flex;align-items:center;gap:16px;justify-content:space-between}
+.lw-bigtag{position:relative;background:var(--tag);border:2.5px solid var(--ink);border-radius:5px 16px 16px 5px;padding:6px 16px 7px 26px;font-size:34px;font-weight:900;letter-spacing:-.02em;line-height:1;transform:rotate(-1.6deg);box-shadow:0 4px 0 rgba(20,32,46,.16)}
+.lw-bigtag::before{content:"";position:absolute;left:9px;top:50%;width:8px;height:8px;border:2.5px solid var(--ink);border-radius:50%;transform:translateY(-50%);background:#fff}
+.lw-bigtag small{display:block;font-size:12px;font-weight:800;letter-spacing:.02em;margin-top:3px}
+.lw-note{color:var(--muted);font-size:13.5px;font-weight:600;text-align:right;line-height:1.45}
+.lw-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px;padding-bottom:12px;border-bottom:6px solid #e3e9f0}
+.thumb{margin:0}
+.thumb i{display:block;height:74px;border-radius:7px;border:1px solid var(--line);background-image:url(/assets/seller-shelf.webp);background-size:420% auto;background-repeat:no-repeat}
+.thumb figcaption{margin-top:5px;font-size:12px;font-weight:800;color:var(--muted);text-align:center}
+.thumb:nth-child(1) i{background-position:6% 64%}
+.thumb:nth-child(2) i{background-position:36% 60%}
+.thumb:nth-child(3) i{background-position:66% 42%}
+.thumb:nth-child(4) i{background-position:97% 72%}
+.lw-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+.lw-tag{position:relative;border:2px solid var(--line);background:#fbfcfe;border-radius:4px 12px 12px 4px;padding:6px 12px 6px 20px;font:inherit;font-weight:800;font-size:13px;cursor:pointer;color:var(--ink)}
+.lw-tag::before{content:"";position:absolute;left:7px;top:50%;width:5px;height:5px;border:2px solid var(--muted);border-radius:50%;transform:translateY(-50%);background:#fff}
+.lw-tag b{color:var(--cobalt)}
+.lw-tag[aria-pressed="true"]{background:var(--tag);border-color:var(--ink)}
+.lw-tag[aria-pressed="true"] b{color:var(--ink)}
 .sticky{display:none}
+.swipe-hint{display:none}
 @media(max-width:760px){
- h1{font-size:32px}.answer{font-size:15.5px}main{padding-top:16px}.src-tail{display:none}.keep-row .big{font-size:44px}.ledger-row{padding:14px 18px}
- .inputs{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}
+ html{scroll-padding-bottom:108px}
+ .nav{padding-top:9px;padding-bottom:9px}
+ h1{font-size:29px;margin:4px 0 7px}.answer{font-size:15px;line-height:1.38}main{padding:10px 0 136px}
+ .src{font-size:12.5px;margin-top:7px}.src-tail{display:none}
+ .inputs{grid-template-columns:repeat(3,1fr);gap:10px}.inputs>div{display:flex;flex-direction:column;justify-content:flex-end}.cards{grid-template-columns:1fr}
  nav a:not(.on){display:none}
- .ledger-row{padding:16px 18px}
- .keep-row{grid-template-columns:1fr}.keep-row .feebox{text-align:left}
- .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;background:var(--cobalt);color:#fff;border-radius:14px;padding:11px 16px;align-items:center;justify-content:space-between;box-shadow:0 12px 30px rgba(0,40,110,.4)}
- .sticky small{display:block;color:#bcd4ff;font-size:11.5px;font-weight:800;letter-spacing:.07em}
- .sticky b{font-size:25px;font-variant-numeric:tabular-nums}
- .sticky button{background:var(--tag);color:var(--ink);border:0;border-radius:10px;padding:11px 15px;font:inherit;font-weight:800;cursor:pointer}
+ .hero{grid-template-columns:1fr;gap:10px}
+ .labelwall{padding:11px 13px 10px}
+ .lw-bigtag{font-size:25px;padding:5px 13px 6px 22px}.lw-bigtag small{font-size:10.5px}
+ .lw-note{display:none}
+ .lw-grid{gap:7px;margin-top:11px;padding-bottom:8px;border-bottom-width:5px}
+ .thumb i{height:46px}.thumb figcaption{font-size:10px;margin-top:3px}
+ .lw-tags{flex-wrap:nowrap;overflow-x:auto;margin:10px -13px 0;padding:2px 13px 4px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent 99%);mask-image:linear-gradient(90deg,#000 88%,transparent 99%)}
+ .lw-tags::-webkit-scrollbar{display:none}
+ .lw-tag{flex:0 0 auto;font-size:12px;padding:5px 10px 5px 18px}
+ .shelf{margin-top:12px}
+ .ledger-row{padding:10px 16px}
+ .keep-row{grid-template-columns:1fr auto;gap:4px 14px}
+ .keep-row .big{font-size:34px}.keep-row .per{display:none}
+ .keep-row .feebox{text-align:right}.keep-row .feebox b{font-size:21px}
+ h2{font-size:19px}
+ .ledger-row:nth-child(2) .rowhead{flex-wrap:nowrap}.swipe-hint{display:inline;font-size:12px;font-weight:800;color:var(--cobalt);white-space:nowrap}
+ .ledger-row:nth-child(2) .rowhead p{display:none}
+ .tags{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:5px 16px 7px;scrollbar-width:none;-webkit-overflow-scrolling:touch;-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent 99%);mask-image:linear-gradient(90deg,#000 86%,transparent 99%)}
+ .tags::-webkit-scrollbar{display:none}
+ .tag{flex:0 0 auto;padding:8px 13px 8px 22px;font-size:13.5px}
+ .tag small{font-size:11.5px}
+ label{font-size:10px;line-height:1.3;letter-spacing:0;margin-bottom:4px}
+ input{padding:10px;font-size:16px}
+ .sticky{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:9;background:var(--cobalt);color:#fff;border-radius:14px;padding:8px 13px;align-items:center;justify-content:space-between;box-shadow:0 12px 30px rgba(0,40,110,.4)}
+ .sticky small{display:block;color:#bcd4ff;font-size:11px;font-weight:800;letter-spacing:.07em}
+ .sticky b{font-size:20px;line-height:1.15;font-variant-numeric:tabular-nums}
+ .sticky button{background:var(--tag);color:var(--ink);border:0;border-radius:10px;padding:9px 12px;font:inherit;font-weight:800;cursor:pointer}
 }
 </style></head><body>
 <header><div class="wrap nav"><a class="brand" href="index.html"><span class="tagico">%</span>Seller Fee Shelf</a>
 <nav><a href="index.html" class="on">eBay fees</a><a href="ebay-fees-on-100-item.html">$100 eBay fees</a><a href="shopify-fee-calculator.html">Shopify fees</a><a href="poshmark-fee-calculator.html">Poshmark fees</a><a href="mercari-fee-calculator.html">Mercari fees</a></nav></div></header>
 <main class="wrap">
+<div class="hero"><div>
 <span class="kicker">eBay seller fees · final value fee</span>
 <h1>eBay Fee Calculator</h1>
 <p class="answer">eBay charges <b>13.6% + $0.40 per order</b> in most categories ($0.30 on sales of $10 or less), on the total amount of the sale — item, shipping and sales tax included. On a $50 item with $5 shipping, fees are $7.88 and you keep $47.12.</p>
 <p class="src">Rates checked December 15, 2026 against <a href="https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees" rel="noopener">eBay Seller Center — Seller fees</a>. <span class="src-tail">Unofficial calculator, not affiliated with eBay. Tap your shelf tag, type your price, read the ledger.</span></p>
+</div>
+<div class="labelwall" aria-label="Shelf of second-hand items with their fee tags">
+<div class="lw-head"><span class="lw-bigtag">13.6%<small>+ 40¢ per order · most categories</small></span><span class="lw-note">The tag is the rate.<br>Tap a tag, read the ledger.</span></div>
+<div class="lw-grid" role="img" aria-label="A reseller's shelf: folded denim and tees, used sneakers, poly mailers with a postage scale, and packing boxes">
+<figure class="thumb"><i></i><figcaption>Denim &amp; tees</figcaption></figure>
+<figure class="thumb"><i></i><figcaption>Used sneakers</figcaption></figure>
+<figure class="thumb"><i></i><figcaption>Poly mailers</figcaption></figure>
+<figure class="thumb"><i></i><figcaption>Packing boxes</figcaption></figure>
+</div>
+<div class="lw-tags" role="group" aria-label="Category fee tags">
+<button type="button" class="lw-tag" data-idx="0" aria-pressed="true">Most <b>13.6%</b></button>
+<button type="button" class="lw-tag" data-idx="1" aria-pressed="false">Books &amp; media <b>15.3%</b></button>
+<button type="button" class="lw-tag" data-idx="5" aria-pressed="false">Guitars <b>6.7%</b></button>
+<button type="button" class="lw-tag" data-idx="6" aria-pressed="false">Sneakers $150+ <b>8%</b></button>
+<button type="button" class="lw-tag" data-idx="3" aria-pressed="false">Jewelry <b>15%</b></button>
+</div>
+</div>
+</div>
 
 <div class="shelf" aria-label="Fee calculator">
 <div class="ledger-row keep-row">
@@ -113,7 +181,7 @@ footer .labs a{background:#fff;border:1.5px solid var(--line);border-radius:99px
 <div class="feebox"><span>eBay takes</span><b id="r-fee">$7.88</b><span id="r-eff">14.3% of the total sale</span></div>
 </div>
 <div class="ledger-row" style="display:block">
-<div class="rowhead"><h2>1 · Pick your category tag</h2><p>The tag is the rate — most shelves sit at 13.6%.</p></div>
+<div class="rowhead"><h2>1 · Pick your category tag</h2><p>The tag is the rate — most shelves sit at 13.6%.</p><span class="swipe-hint" aria-hidden="true">Swipe →</span></div>
 <div class="tags" id="tags" role="group" aria-label="Category"></div>
 </div>
 <div class="ledger-row" style="display:block">
@@ -250,6 +318,16 @@ $("share").addEventListener("click",function(){share(this);});
 $("share2").addEventListener("click",function(){share(this);});
 document.addEventListener("click",function(e){var a=e.target.closest?e.target.closest("a"):null;if(a&&a.hostname&&a.hostname!==location.hostname&&window.gtag)gtag("event","outbound_click",{link_url:a.href});});
 calc(false);
+})();
+</script>
+<script>
+(function(){
+var lw=document.querySelectorAll(".lw-tag");
+function sync(){var tags=document.querySelectorAll("#tags .tag");lw.forEach(function(b){var t=tags[+b.dataset.idx];b.setAttribute("aria-pressed",t&&t.getAttribute("aria-pressed")==="true"?"true":"false");});}
+lw.forEach(function(b){b.addEventListener("click",function(){var t=document.querySelectorAll("#tags .tag")[+b.dataset.idx];if(t)t.click();sync();});});
+document.getElementById("tags").addEventListener("click",function(){setTimeout(sync,0);});
+document.getElementById("dotplot").addEventListener("click",function(){setTimeout(sync,0);});
+sync();
 })();
 </script>
 </body></html>
