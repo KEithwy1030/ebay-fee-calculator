@@ -5,39 +5,251 @@
 <meta property="og:title" content="eBay Fee Calculator — Final Value Fees by Category (2026)"><meta property="og:description" content="eBay charges 13.6% + $0.40 per order in most categories. Calculate final value fees by category, including shipping, and see exactly what you keep.">
 <meta property="og:type" content="website"><meta property="og:image" content="/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LRL41Z45DM"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-LRL41Z45DM');window.FEE_CFG={"type": "ebay"};</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-LRL41Z45DM');</script>
 <meta name="google-site-verification" content="_TzJS8R0X5cdqI3E9GhXv39p3ehD7FemOH0FxWCYoy4" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "eBay Fee Calculator", "url": "https://ebay-fee-calculator-xi.vercel.app/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "eBay charges 13.6% + $0.40 per order in most categories. Calculate final value fees by category, including shipping, and see exactly what you keep."}</script></head><body>
-<header><div class="nav"><a class="brand" href="index.html"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 6h20l16 16-20 20L6 26z" fill="#1d3557"/><circle cx="15" cy="15" r="4" fill="#f6f1e7"/><text x="27" y="36" font-size="19" font-weight="800" fill="#c0392b" font-family="Georgia,serif">%</text></svg>Seller Fee Receipts</a><nav><a href="index.html" class="on">eBay fees</a><a href="ebay-fees-on-100-item.html" class="">$100 eBay fees</a><a href="shopify-fee-calculator.html" class="">Shopify fees</a><a href="poshmark-fee-calculator.html" class="">Poshmark fees</a><a href="mercari-fee-calculator.html" class="">Mercari fees</a></nav></div></header>
-<main>
-<div class="hero"><div>
-<span class="kicker">eBay seller fees</span><h1>eBay Fee Calculator</h1>
-<p class="answer">eBay charges <b>13.6% + $0.40 per order</b> in most categories ($0.30 per order on sales of $10 or less), calculated on the total amount of the sale including shipping and sales tax.</p>
-<p class="src">Rates checked December 15, 2026 against the official source: <a href="https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees" rel="noopener">eBay Seller Center — Seller fees</a>. Unofficial calculator — not affiliated with the platform.</p>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "eBay Fee Calculator", "url": "https://ebay-fee-calculator-xi.vercel.app/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "eBay charges 13.6% + $0.40 per order in most categories. Calculate final value fees by category, including shipping, and see exactly what you keep."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does eBay take from a $50 sale?","acceptedAnswer":{"@type":"Answer","text":"In most categories: 13.6% of the total amount of the sale plus $0.40 per order. On a $50 item with $5 shipping that is $7.88 in fees, so you keep $47.12 before your item cost and postage."}},{"@type":"Question","name":"Does eBay charge fees on shipping?","acceptedAnswer":{"@type":"Answer","text":"Yes. The final value fee percentage applies to the total amount of the sale, which includes shipping costs collected from the buyer and sales tax."}},{"@type":"Question","name":"Is there a separate payment processing fee on eBay?","acceptedAnswer":{"@type":"Answer","text":"No. eBay charges one final value fee when the item sells; there is no third-party payment processing fee on top."}}]}</script>
+<style>
+:root{--bg:#f4f6f8;--ink:#14202e;--muted:#5b6b7a;--cobalt:#0047c7;--cobalt-d:#00338f;--tag:#ffd21f;--line:#d7dee6;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.55}
+a{color:var(--cobalt)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header{background:#fff;border-bottom:3px solid var(--cobalt)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.brand .tagico{background:var(--tag);border:2px solid var(--ink);border-radius:4px 12px 12px 4px;padding:2px 10px 2px 14px;position:relative;font-size:16px}
+.brand .tagico::before{content:"";position:absolute;left:4px;top:50%;width:5px;height:5px;border:2px solid var(--ink);border-radius:50%;transform:translateY(-50%);background:#fff}
+nav{display:flex;gap:16px;font-size:14px;font-weight:600;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none}nav a.on{color:var(--cobalt);border-bottom:3px solid var(--tag)}
+main{padding:30px 0 120px}
+.kicker{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cobalt)}
+h1{font-size:clamp(34px,5.4vw,54px);font-weight:900;letter-spacing:-.02em;line-height:1.04;margin:6px 0 10px}
+.answer{font-size:18.5px;max-width:820px;margin:0}
+.answer b{background:var(--tag);padding:0 7px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.src{color:var(--muted);font-size:13.5px;margin:10px 0 0}
+.shelf{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-top:26px;overflow:hidden;box-shadow:0 8px 28px rgba(20,40,70,.07)}
+.ledger-row{display:grid;grid-template-columns:1fr auto;gap:8px 26px;align-items:center;padding:18px 24px;border-bottom:1px solid var(--line)}
+.ledger-row:last-child{border-bottom:0}
+.keep-row{background:var(--cobalt);color:#fff}
+.keep-row .lbl{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#bcd4ff}
+.keep-row .big{font-size:clamp(42px,7vw,64px);font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.keep-row .per{color:#dbe8ff;font-size:14.5px}
+.keep-row .feebox{text-align:right;font-variant-numeric:tabular-nums}
+.keep-row .feebox b{font-size:26px;color:var(--tag)}
+.keep-row .feebox span{display:block;font-size:13px;color:#bcd4ff}
+h2{font-size:24px;font-weight:900;letter-spacing:-.01em;margin:0}
+.rowhead{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+.rowhead p{margin:0;color:var(--muted);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:9px;padding:4px 0 2px}
+.tag{position:relative;border:2px solid var(--line);background:#fbfcfe;border-radius:4px 14px 14px 4px;padding:9px 15px 9px 24px;font:inherit;font-weight:700;font-size:14.5px;cursor:pointer;color:var(--ink);text-align:left}
+.tag::before{content:"";position:absolute;left:8px;top:50%;width:6px;height:6px;border:2px solid var(--muted);border-radius:50%;transform:translateY(-50%);background:#fff}
+.tag small{display:block;font-weight:600;color:var(--muted);font-size:12.5px}
+.tag[aria-pressed="true"]{background:var(--tag);border-color:var(--ink)}
+.tag[aria-pressed="true"] small{color:#5c4d00}
+.inputs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+label{display:block;font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+input{width:100%;padding:13px 14px;border:2px solid var(--line);border-radius:8px;font:inherit;font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;background:#fbfcfe}
+input:focus{outline:3px solid #cfe0ff;border-color:var(--cobalt)}
+.lines{font-variant-numeric:tabular-nums;font-size:16px;width:100%}
+.lines div{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line)}
+.lines div:last-child{border-bottom:0}
+.lines .fee{color:var(--cobalt-d);font-weight:800}
+.lines .tot{font-weight:900;font-size:18px}
+.split{display:flex;height:34px;border-radius:7px;overflow:hidden;border:2px solid var(--ink);margin:8px 0}
+.split i{display:block;height:100%;transition:width .25s}
+.split .s-keep{background:var(--cobalt)}.split .s-fvf{background:var(--tag)}.split .s-per{background:#94a9bd}.split .s-cost{background:#b9c9da}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--muted);font-weight:600}
+.legend i{width:11px;height:11px;display:inline-block;border-radius:3px;margin-right:5px;border:1px solid rgba(0,0,0,.18)}
+.dotplot{position:relative;height:118px;margin:14px 6px 4px}
+.axis{position:absolute;left:0;right:0;bottom:26px;height:2px;background:var(--line)}
+.tick{position:absolute;bottom:6px;transform:translateX(-50%);font-size:12px;color:var(--muted);font-weight:700}
+.dot{position:absolute;bottom:26px;transform:translate(-50%,50%);width:17px;height:17px;border-radius:50%;background:#fff;border:3px solid var(--cobalt);cursor:pointer;padding:0}
+.dot span{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:12px;font-weight:800;color:var(--muted);white-space:nowrap}
+.dot.sel{width:27px;height:27px;background:var(--tag);border-color:var(--ink);z-index:2}
+.dot.sel span{color:var(--ink);font-size:14px;bottom:32px}
+.dot.hi span{bottom:44px}
+.share{width:100%;padding:15px;border:0;border-radius:9px;background:var(--ink);color:#fff;font:inherit;font-weight:800;font-size:16.5px;cursor:pointer}
+section{margin-top:44px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-variant-numeric:tabular-nums}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+thead th{background:var(--ink);color:#fff}
+td.num,th.num{text-align:right;font-weight:700}
+tr.selrow td{background:#fff6cf}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:15px 18px;margin:10px 0}
+.faq summary{font-weight:800;cursor:pointer;font-size:16.5px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-top:5px solid var(--cobalt);border-radius:10px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.card h3{margin:0 0 4px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);padding:26px 0 110px;color:var(--muted);font-size:13.5px}
+footer .labs{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
+footer .labs a{background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:5px 11px;text-decoration:none;color:var(--ink);font-size:12.5px;font-weight:700}
+.sticky{display:none}
+@media(max-width:760px){
+ h1{font-size:32px}.answer{font-size:15.5px}main{padding-top:16px}.src-tail{display:none}.keep-row .big{font-size:44px}.ledger-row{padding:14px 18px}
+ .inputs{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}
+ nav a:not(.on){display:none}
+ .ledger-row{padding:16px 18px}
+ .keep-row{grid-template-columns:1fr}.keep-row .feebox{text-align:left}
+ .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;background:var(--cobalt);color:#fff;border-radius:14px;padding:11px 16px;align-items:center;justify-content:space-between;box-shadow:0 12px 30px rgba(0,40,110,.4)}
+ .sticky small{display:block;color:#bcd4ff;font-size:11.5px;font-weight:800;letter-spacing:.07em}
+ .sticky b{font-size:25px;font-variant-numeric:tabular-nums}
+ .sticky button{background:var(--tag);color:var(--ink);border:0;border-radius:10px;padding:11px 15px;font:inherit;font-weight:800;cursor:pointer}
+}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="index.html"><span class="tagico">%</span>Seller Fee Shelf</a>
+<nav><a href="index.html" class="on">eBay fees</a><a href="ebay-fees-on-100-item.html">$100 eBay fees</a><a href="shopify-fee-calculator.html">Shopify fees</a><a href="poshmark-fee-calculator.html">Poshmark fees</a><a href="mercari-fee-calculator.html">Mercari fees</a></nav></div></header>
+<main class="wrap">
+<span class="kicker">eBay seller fees · final value fee</span>
+<h1>eBay Fee Calculator</h1>
+<p class="answer">eBay charges <b>13.6% + $0.40 per order</b> in most categories ($0.30 on sales of $10 or less), on the total amount of the sale — item, shipping and sales tax included. On a $50 item with $5 shipping, fees are $7.88 and you keep $47.12.</p>
+<p class="src">Rates checked December 15, 2026 against <a href="https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees" rel="noopener">eBay Seller Center — Seller fees</a>. <span class="src-tail">Unofficial calculator, not affiliated with eBay. Tap your shelf tag, type your price, read the ledger.</span></p>
 
+<div class="shelf" aria-label="Fee calculator">
+<div class="ledger-row keep-row">
+<div><div class="lbl">You keep</div><div class="big" id="r-keep">$47.12</div><div class="per" id="r-per">of the $55.00 total sale, before your item cost and postage</div></div>
+<div class="feebox"><span>eBay takes</span><b id="r-fee">$7.88</b><span id="r-eff">14.3% of the total sale</span></div>
 </div>
-<div class="receipt"><span class="stamp">EBAY · 13.6%</span><h2>Fee receipt</h2>
-<label for="cat">Category</label><select id="cat"><option value="13.6" selected>Most categories — 13.6%</option><option value="15.3">Books, Movies &amp; TV, Music — 15.3%</option><option value="13.25">Coins &amp; Paper Money / Trading Cards — 13.25%</option><option value="15" data-cap="5000" data-over="9">Jewelry &amp; Watches (most) — 15%</option><option value="15" data-cap="2000" data-over="9">Women's Bags &amp; Handbags — 15%</option><option value="6.7">Guitars &amp; Basses — 6.7%</option><option value="8" data-noper="1" data-cap="999999">Sneakers over $150 — 8%, no per-order fee</option></select><div class="row"><div><label for="price">Item price ($)</label><input id="price" type="number" min="0" step="0.01" value="50"></div><div><label for="ship">Shipping charged to buyer ($)</label><input id="ship" type="number" min="0" step="0.01" value="5"></div></div><label for="cost">Your item cost ($) — optional</label><input id="cost" type="number" min="0" step="0.01" value="20">
-<button type="button" onclick="calc()">Calculate my fees</button>
-<div class="out" id="out"></div>
-</div></div>
-<section><h2 class="sec">Official fee table</h2><table><tr><th>Category</th><th>Final value fee</th><th>Per-order fee</th></tr>
-<tr><td>Most categories</td><td class="num">13.6% up to $7,500, then 2.35%</td><td class="num">$0.40 ($0.30 if $10 or less)</td></tr>
-<tr><td>Books &amp; Magazines, Movies &amp; TV, Music</td><td class="num">15.3% up to $7,500, then 2.35%</td><td class="num">$0.40 / $0.30</td></tr>
-<tr><td>Coins &amp; Paper Money, Trading Cards</td><td class="num">13.25% up to $7,500, then 2.35%</td><td class="num">$0.40 / $0.30</td></tr>
-<tr><td>Jewelry &amp; Watches (most)</td><td class="num">15% up to $5,000, then 9%</td><td class="num">$0.40 / $0.30</td></tr>
-<tr><td>Women's Bags &amp; Handbags</td><td class="num">15% up to $2,000, then 9%</td><td class="num">$0.40 / $0.30</td></tr>
-<tr><td>Guitars &amp; Basses</td><td class="num">6.7% up to $7,500, then 2.35%</td><td class="num">$0.40 / $0.30</td></tr>
-<tr><td>Sneakers over $150</td><td class="num">8%</td><td class="num">none</td></tr>
-<tr><td>Insertion fee</td><td class="num">First 250 listings/month free, then $0.35</td><td class="num">—</td></tr></table>
-<p class="src">The fee is charged on the total amount of the sale: item price + shipping collected from the buyer + sales tax and other applicable charges. Source: <a href="https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees" rel="noopener">eBay Seller Center — Seller fees</a>.</p></section>
-<section class="faq"><h2 class="sec">Questions sellers ask</h2><h3>How much does eBay take from a $50 sale?</h3><p>In most categories: 13.6% of the total amount of the sale plus $0.40 per order. On a $50 item with $5 shipping that is $7.88 in fees, so you keep $47.12 before your item cost and postage. See <a href="ebay-fees-on-100-item.html">eBay fees on a $100 item</a> for worked examples from $10 to $1,000.</p>
-<h3>Does eBay charge fees on shipping?</h3><p>Yes. The final value fee percentage applies to the total amount of the sale, which includes shipping costs collected from the buyer and sales tax.</p>
-<h3>Is there a separate payment processing fee?</h3><p>No. eBay charges one final value fee when the item sells; there is no third-party payment processing fee on top.</p></section>
-<section><h2 class="sec">Other marketplace fee calculators</h2><div class="cards"><a class="card" href="shopify-fee-calculator.html"><h3>Shopify fee calculator</h3><p>2.9% + 30¢ on the Basic plan</p></a><a class="card" href="poshmark-fee-calculator.html"><h3>Poshmark fee calculator</h3><p>$2.95 under $15, then 20%</p></a><a class="card" href="mercari-fee-calculator.html"><h3>Mercari fee calculator</h3><p>10% seller fee, 3.6% buyer fee</p></a><a class="card" href="ebay-fees-on-100-item.html"><h3>eBay fees on a $100 item</h3><p>$14.00 in fees, you keep $86.00</p></a></div></section>
+<div class="ledger-row" style="display:block">
+<div class="rowhead"><h2>1 · Pick your category tag</h2><p>The tag is the rate — most shelves sit at 13.6%.</p></div>
+<div class="tags" id="tags" role="group" aria-label="Category"></div>
+</div>
+<div class="ledger-row" style="display:block">
+<h2 style="margin-bottom:12px">2 · Your numbers</h2>
+<div class="inputs">
+<div><label for="price">Item price ($)</label><input id="price" type="number" min="0" step="0.01" value="50" inputmode="decimal"></div>
+<div><label for="ship">Shipping charged to buyer ($)</label><input id="ship" type="number" min="0" step="0.01" value="5" inputmode="decimal"></div>
+<div><label for="cost">Your item cost ($) · optional</label><input id="cost" type="number" min="0" step="0.01" value="20" inputmode="decimal"></div>
+</div>
+</div>
+<div class="ledger-row" style="display:block">
+<div class="rowhead"><h2>3 · Where the money goes</h2><p id="split-cap">Every dollar of this sale, split four ways.</p></div>
+<div class="split" aria-hidden="true"><i class="s-keep" id="sp-keep"></i><i class="s-cost" id="sp-cost"></i><i class="s-fvf" id="sp-fvf"></i><i class="s-per" id="sp-per"></i></div>
+<div class="legend"><span><i style="background:var(--cobalt)"></i>You keep after cost</span><span><i style="background:#b9c9da"></i>Your item cost</span><span><i style="background:var(--tag)"></i>Final value fee</span><span><i style="background:#94a9bd"></i>Per-order fee</span></div>
+<div class="lines" style="margin-top:14px">
+<div><span>Total amount of sale (item + shipping)</span><span id="l-total">$55.00</span></div>
+<div><span id="l-fvf-lbl">Final value fee (13.6%)</span><span class="fee" id="l-fvf">−$7.48</span></div>
+<div><span>Per-order fee</span><span class="fee" id="l-per">−$0.40</span></div>
+<div class="tot"><span>You keep</span><span id="l-keep">$47.12</span></div>
+<div><span>Profit after item cost</span><span id="l-profit">$27.12</span></div>
+</div>
+</div>
+<div class="ledger-row" style="display:block">
+<div class="rowhead"><h2>Every category rate, on one shelf line</h2><p>Your tag is the yellow dot. Tap any dot to switch category.</p></div>
+<div class="dotplot" id="dotplot"><div class="axis"></div></div>
+</div>
+<div class="ledger-row" style="display:block">
+<button class="share" id="share" type="button">Copy a link to this exact result</button>
+</div>
+</div>
+
+<section>
+<h2>Official fee table</h2>
+<p style="color:var(--muted)">The percentage applies to the total amount of the sale: item price + shipping collected from the buyer + sales tax and other applicable charges. Above each category's cap, the lower second rate applies to the portion over the cap — the calculator handles that for you.</p>
+<table><thead><tr><th>Category</th><th class="num">Final value fee</th><th class="num">Per-order fee</th></tr></thead><tbody id="feetbody">
+<tr data-cat="most"><td>Most categories</td><td class="num">13.6% up to $7,500, then 2.35%</td><td class="num">$0.40 ($0.30 if $10 or less)</td></tr>
+<tr data-cat="media"><td>Books &amp; Magazines, Movies &amp; TV, Music</td><td class="num">15.3% up to $7,500, then 2.35%</td><td class="num">$0.40 / $0.30</td></tr>
+<tr data-cat="cards"><td>Coins &amp; Paper Money, Trading Cards</td><td class="num">13.25% up to $7,500, then 2.35%</td><td class="num">$0.40 / $0.30</td></tr>
+<tr data-cat="jewelry"><td>Jewelry &amp; Watches (most)</td><td class="num">15% up to $5,000, then 9%</td><td class="num">$0.40 / $0.30</td></tr>
+<tr data-cat="bags"><td>Women's Bags &amp; Handbags</td><td class="num">15% up to $2,000, then 9%</td><td class="num">$0.40 / $0.30</td></tr>
+<tr data-cat="guitars"><td>Guitars &amp; Basses</td><td class="num">6.7% up to $7,500, then 2.35%</td><td class="num">$0.40 / $0.30</td></tr>
+<tr data-cat="sneakers"><td>Sneakers over $150</td><td class="num">8%</td><td class="num">none</td></tr>
+<tr><td>Insertion fee</td><td class="num">First 250 listings/month free, then $0.35</td><td class="num">—</td></tr>
+</tbody></table>
+<p class="src">Source: <a href="https://www.ebay.com/sellercenter/selling/start-selling-on-ebay/seller-fees" rel="noopener">eBay Seller Center — Seller fees</a>. Worked example: <a href="ebay-fees-on-100-item.html">eBay fees on a $100 item</a>.</p>
+</section>
+
+<section class="faq">
+<h2>Questions sellers ask</h2>
+<details open><summary>How much does eBay take from a $50 sale?</summary><p>In most categories: 13.6% of the total amount of the sale plus $0.40 per order. On a $50 item with $5 shipping that is $7.88 in fees, so you keep $47.12 before your item cost and postage.</p></details>
+<details><summary>Does eBay charge fees on shipping?</summary><p>Yes. The final value fee percentage applies to the total amount of the sale, which includes shipping costs collected from the buyer and sales tax. “Free shipping” does not avoid it — the money just moves into the item price.</p></details>
+<details><summary>Is there a separate payment processing fee?</summary><p>No. eBay charges one final value fee when the item sells; there is no third-party payment processing fee on top. The only extra is the $0.40 per-order fee ($0.30 on sales of $10 or less), already included above.</p></details>
+</section>
+
+<section>
+<h2>Other marketplace fee calculators</h2>
+<div class="cards" style="margin-top:14px">
+<a class="card" href="shopify-fee-calculator.html"><h3>Shopify fee calculator</h3><p>2.9% + 30¢ on the Basic plan</p></a>
+<a class="card" href="poshmark-fee-calculator.html"><h3>Poshmark fee calculator</h3><p>$2.95 under $15, then 20%</p></a>
+<a class="card" href="mercari-fee-calculator.html"><h3>Mercari fee calculator</h3><p>10% seller fee, 3.6% buyer fee</p></a>
+</div>
+</section>
 </main>
-<footer><div class="in"><span>Unofficial fee calculators. Rates checked December 15, 2026; always confirm on the platform before pricing.</span>
-<a href="privacy.html">Privacy</a><a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a></div><div class="in"><span>More free tools from the same maker: <a href="https://etsy-fee-calculator-six.vercel.app/">Etsy Fee Calculator</a> · <a href="https://gravel-calculator-six.vercel.app/">Gravel Calculator</a> · <a href="https://whatnot-fee-calculator-fawn.vercel.app/">Whatnot Fee Calculator</a> · <a href="https://stripe-fee-calculator-six.vercel.app/">Stripe Fee Calculator</a> · <a href="https://generator-size-calculator-sigma.vercel.app/">Generator Size Calculator</a> · <a href="https://hyrox-training-plan-sepia.vercel.app/">HYROX Training Plan</a> · <a href="https://soccer-coaching-license-two.vercel.app/">Soccer Coaching License</a> · <a href="https://concrete-calculator-henna.vercel.app/">Concrete Calculator</a> · <a href="https://llms-txt-generator-three-gamma.vercel.app/">llms.txt Generator</a> · <a href="https://youtube-monetization-checker-rust.vercel.app/">YouTube Monetization Checker</a> · <a href="https://eu-epr-cost-calculator-azure.vercel.app/">EU EPR Cost Calculator</a> &middot; <a href="https://tiktok-shop-fee-calculator.pages.dev/">TikTok Shop Fee Calculator</a>.</span></div><p><a href="https://auditlab.site/">GeoSeen AI Visibility Audit</a> — check whether ChatGPT and Perplexity mention your brand.</p></footer>
-<script src="/assets/app.js"></script></body></html>
+<footer><div class="wrap">
+<p>Unofficial fee calculators. Rates checked December 15, 2026; always confirm on the platform before pricing. <a href="privacy.html">Privacy</a> · <a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a></p>
+<p>More free seller tools from the same lab:</p>
+<div class="labs"><a href="https://tiktok-shop-fee-calculator.pages.dev/">TikTok Shop fees</a><a href="https://whatnot-fee-calculator-fawn.vercel.app/">Whatnot fees</a><a href="https://etsy-fee-calculator-six.vercel.app/">Etsy fees</a><a href="https://stripe-fee-calculator-six.vercel.app/">Stripe fees</a><a href="https://gravel-calculator-six.vercel.app/">Gravel calculator</a><a href="https://eu-epr-cost-calculator-azure.vercel.app/">EU EPR costs</a></div>
+<p><a href="https://auditlab.site/">GeoSeen AI Visibility Audit</a> — check whether ChatGPT and Perplexity mention your brand.</p>
+</div></footer>
+<div class="sticky"><div><small>YOU KEEP</small><b id="sticky-keep">$47.12</b></div><button type="button" id="share2">Share result</button></div>
+<script>
+(function(){
+var CATS=[
+ {id:"most",name:"Most categories",rate:13.6,cap:7500,over:2.35,per:true},
+ {id:"media",name:"Books, Movies & Music",rate:15.3,cap:7500,over:2.35,per:true},
+ {id:"cards",name:"Coins & Trading Cards",rate:13.25,cap:7500,over:2.35,per:true},
+ {id:"jewelry",name:"Jewelry & Watches",rate:15,cap:5000,over:9,per:true},
+ {id:"bags",name:"Women's Bags",rate:15,cap:2000,over:9,per:true},
+ {id:"guitars",name:"Guitars & Basses",rate:6.7,cap:7500,over:2.35,per:true},
+ {id:"sneakers",name:"Sneakers over $150",rate:8,cap:999999,over:8,per:false}
+];
+var sel=0;
+function $(id){return document.getElementById(id);}
+function num(id){var v=parseFloat($(id).value);return isNaN(v)||v<0?0:v;}
+function money(x){return (x<0?"−$":"$")+Math.abs(x).toFixed(2);}
+var tags=$("tags"),plot=$("dotplot"),tagEls=[],dotEls=[];
+CATS.forEach(function(c,i){
+ var b=document.createElement("button");b.type="button";b.className="tag";
+ b.innerHTML=c.name+"<small>"+c.rate+"%"+(c.per?" + per-order fee":" · no per-order fee")+"</small>";
+ b.addEventListener("click",function(){sel=i;calc(true);});
+ tags.appendChild(b);tagEls.push(b);
+ var d=document.createElement("button");d.type="button";d.className="dot"+(c.rate>=15?" hi":"");
+ d.style.left=(c.rate/17*100)+"%";d.setAttribute("aria-label",c.name+" "+c.rate+"%");
+ d.innerHTML="<span>"+c.rate+"%</span>";
+ d.addEventListener("click",function(){sel=i;calc(true);});
+ plot.appendChild(d);dotEls.push(d);
+});
+[0,5,10,15].forEach(function(v){var t=document.createElement("span");t.className="tick";t.style.left=(v/17*100)+"%";t.textContent=v+"%";plot.appendChild(t);});
+function calc(fire){
+ var c=CATS[sel],price=num("price"),ship=num("ship"),cost=num("cost"),total=price+ship;
+ var per=c.per?(total<=10?0.30:0.40):0;
+ var fvf=Math.min(total,c.cap)*c.rate/100+Math.max(0,total-c.cap)*c.over/100;
+ var fee=fvf+per,keep=total-fee,profit=keep-cost;
+ tagEls.forEach(function(el,i){el.setAttribute("aria-pressed",i===sel?"true":"false");});
+ dotEls.forEach(function(el,i){el.className="dot"+(CATS[i].rate>=15?" hi":"")+(i===sel?" sel":"");});
+ document.querySelectorAll("#feetbody tr").forEach(function(tr){tr.className=tr.dataset.cat===c.id?"selrow":"";});
+ $("r-keep").textContent=money(keep);$("sticky-keep").textContent=money(keep);
+ $("r-per").textContent="of the "+money(total)+" total sale in "+c.name+", before your item cost and postage";
+ $("r-fee").textContent=money(fee);
+ $("r-eff").textContent=total>0?(fee/total*100).toFixed(1)+"% of the total sale":"—";
+ $("l-total").textContent=money(total);
+ $("l-fvf-lbl").textContent="Final value fee ("+c.rate+"%"+(total>c.cap?", then "+c.over+"% over "+money(c.cap):"")+")";
+ $("l-fvf").textContent="−"+money(fvf);$("l-per").textContent="−"+money(per);
+ $("l-keep").textContent=money(keep);$("l-profit").textContent=money(profit);
+ var denom=Math.max(total,0.01);
+ var k=Math.max(0,profit)/denom*100,x=Math.min(cost,Math.max(0,keep))/denom*100,f=fvf/denom*100,p=per/denom*100;
+ $("sp-keep").style.width=k+"%";$("sp-cost").style.width=x+"%";$("sp-fvf").style.width=f+"%";$("sp-per").style.width=p+"%";
+ $("split-cap").textContent="Of this "+money(total)+" sale: eBay's final value fee is "+money(fvf)+", the per-order fee "+money(per)+", and you keep "+money(keep)+".";
+ if(fire&&window.gtag)gtag("event","calculate",{platform:"ebay",category:c.id,price:price,fee:Math.round(fee*100)/100});
+}
+["price","ship","cost"].forEach(function(id){$(id).addEventListener("input",function(){calc(true);});});
+var q=new URLSearchParams(location.search);
+["price","ship","cost"].forEach(function(id){if(q.get(id)!==null)$(id).value=q.get(id);});
+if(q.get("cat")){var i=CATS.findIndex(function(c){return c.id===q.get("cat");});if(i>=0)sel=i;}
+function share(btn){
+ var p=new URLSearchParams({cat:CATS[sel].id,price:$("price").value,ship:$("ship").value,cost:$("cost").value});
+ var url=location.origin+location.pathname+"?"+p.toString();
+ history.replaceState(null,"",url);
+ function done(){var t=btn.textContent;btn.textContent="Link copied ✓";setTimeout(function(){btn.textContent=t;},1800);if(window.gtag)gtag("event","share_result");}
+ if(navigator.share){navigator.share({title:document.title,url:url}).then(done).catch(function(){});}
+ else if(navigator.clipboard){navigator.clipboard.writeText(url).then(done);}
+}
+$("share").addEventListener("click",function(){share(this);});
+$("share2").addEventListener("click",function(){share(this);});
+document.addEventListener("click",function(e){var a=e.target.closest?e.target.closest("a"):null;if(a&&a.hostname&&a.hostname!==location.hostname&&window.gtag)gtag("event","outbound_click",{link_url:a.href});});
+calc(false);
+})();
+</script>
+</body></html>
