@@ -2,7 +2,9 @@
 
 气质：「二手货架标签墙」。冷灰白底、钴蓝账行、价签黄选中态；类别是带孔的货架价签，点选切换。
 防撞：与 tiktok 浅灰紫取景框、whatnot 黑紫竞拍、EPR 地图、NameCheck 奶油纸红印章全不同。
-注：shopify/poshmark/mercari 内页仍用旧 assets/style.css（收据风），首页已独立内联样式，互不影响。
+注：shopify/poshmark/mercari 内页 2026-12-19 已对齐首页新风（assets/shelf.css，token 与首页一致）；旧 assets/style.css 仅剩 404/privacy/$100 页在用。
+- 首屏资产 v2（2026-12-19 资产重判）：撤大图。hero 右栏改货架标签墙排版——大价签「13.6% + 40¢」领衔（排版即信息），assets/seller-shelf.webp 只作小物件缩略图网格（牛仔裤/旧鞋/快递袋/纸箱四格，CSS 背景裁切同一张 1200×800 约70KB），墙下五枚类别价签可点、与计算器类别同步选中。二手卖家的世界是货架和价签，不是大片。盲评84。
+- 手机首屏顺序（2026-12-19 盲评返修）：标题→答案→标签墙（大价签+四格缩略图+价签横滑）→钴蓝结果行（双列紧凑）→类别价签横滑一行→价格/运费输入露头，390×844 内可见；吸底条变薄 + scroll-padding-bottom 不遮标题。内页 Calculate 改价签黄+墨边，结果行同首页（钴蓝底、YOU KEEP 小字、黄数字）。
 
 ## Token
 - --bg:#f4f6f8 --ink:#14202e --cobalt:#0047c7 --tag:#ffd21f --muted:#5b6b7a
