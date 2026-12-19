@@ -4,7 +4,7 @@ function track(name,params){if(window.gtag)gtag('event',name,params||{})}
 document.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&a.hostname&&a.hostname!==location.hostname)track('outbound_click',{link_url:a.href})});
 function calc(){
  var p=parseFloat(document.getElementById('price').value)||0;
- var ship=parseFloat(document.getElementById('ship').value)||0;
+ var shipEl=document.getElementById('ship');var ship=shipEl?(parseFloat(shipEl.value)||0):0;
  var cost=parseFloat(document.getElementById('cost').value)||0;
  var cfg=window.FEE_CFG,fee=0,lines=[];
  if(cfg.type==='ebay'){
