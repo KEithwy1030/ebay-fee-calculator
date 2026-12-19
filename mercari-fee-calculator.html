@@ -5,11 +5,59 @@
 <meta property="og:title" content="Mercari Fee Calculator — 10% Seller Fee + 3.6% Buyer Fee (2026)"><meta property="og:description" content="Mercari charges sellers a flat 10% on item price plus buyer-paid shipping, and buyers 3.6%. Calculate exactly what you keep on every sale.">
 <meta property="og:type" content="website"><meta property="og:image" content="/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f8;--ink:#14202e;--muted:#5b6b7a;--cobalt:#0047c7;--cobalt-d:#00338f;--tag:#ffd21f;--line:#d7dee6;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.55}
+a{color:var(--cobalt)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header{background:#fff;border-bottom:3px solid var(--cobalt)}
+.nav{max-width:1180px;margin:0 auto;padding:13px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.brand .tagico{background:var(--tag);border:2px solid var(--ink);border-radius:4px 12px 12px 4px;padding:2px 10px 2px 14px;position:relative;font-size:16px}
+.brand .tagico::before{content:"";position:absolute;left:4px;top:50%;width:5px;height:5px;border:2px solid var(--ink);border-radius:50%;transform:translateY(-50%);background:#fff}
+nav{display:flex;gap:16px;font-size:14px;font-weight:600;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none}nav a.on{color:var(--cobalt);border-bottom:3px solid var(--tag)}
+main{max-width:1180px;margin:0 auto;padding:30px 22px 60px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:start}
+.kicker{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cobalt)}
+h1{font-size:clamp(34px,5.4vw,54px);font-weight:900;letter-spacing:-.02em;line-height:1.04;margin:6px 0 10px}
+.answer{font-size:18.5px;margin:0}
+.answer b{background:var(--tag);padding:0 7px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.src{color:var(--muted);font-size:13.5px;margin:10px 0 0}
+.receipt{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 24px 26px;position:relative;box-shadow:0 8px 28px rgba(20,40,70,.07)}
+.receipt h2{margin:0 0 4px;font-size:24px;font-weight:900;letter-spacing:-.01em}
+.stamp{position:absolute;top:20px;right:20px;background:var(--tag);border:2px solid var(--ink);border-radius:4px 12px 12px 4px;color:var(--ink);font-weight:800;letter-spacing:.06em;padding:2px 10px 2px 12px;font-size:12px}
+label{display:block;font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+input,select{width:100%;padding:13px 14px;border:2px solid var(--line);border-radius:8px;font:inherit;font-size:17px;font-weight:700;font-variant-numeric:tabular-nums;background:#fbfcfe;color:var(--ink)}
+input:focus,select:focus{outline:3px solid #cfe0ff;border-color:var(--cobalt)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+button{width:100%;margin-top:18px;background:var(--cobalt);color:#fff;border:0;padding:15px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;border-radius:9px}
+button:hover{background:var(--cobalt-d)}
+.out{margin-top:18px;border-top:1px solid var(--line);padding-top:10px;font-variant-numeric:tabular-nums;font-size:16px}
+.out div{display:flex;justify-content:space-between;gap:16px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.out .fee{color:var(--cobalt-d);font-weight:800}
+.out .keep{border-bottom:0;margin-top:4px;padding-top:10px;font-size:20px;font-weight:900}
+section{margin-top:44px}
+h2.sec{font-size:24px;font-weight:900;letter-spacing:-.01em;margin:0 0 14px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-variant-numeric:tabular-nums}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+thead th,th{background:var(--ink);color:#fff}
+td.num{font-weight:700;color:var(--cobalt-d)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-top:5px solid var(--cobalt);border-radius:10px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.card h3{margin:0 0 4px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px}
+.faq h3{margin:20px 0 4px;font-size:16.5px;font-weight:800}.faq p{margin:0;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:26px 0 60px;color:var(--muted);font-size:13.5px}
+footer .labs{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
+footer .labs a{background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:5px 11px;text-decoration:none;color:var(--ink);font-size:12.5px;font-weight:700}
+@media(max-width:820px){.hero{grid-template-columns:1fr}h1{font-size:32px}.answer{font-size:15.5px}main{padding-top:16px}nav a:not(.on){display:none}.receipt{padding:18px}}
+</style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LRL41Z45DM"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-LRL41Z45DM');window.FEE_CFG={"type": "mercari"};</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Mercari Fee Calculator", "url": "https://ebay-fee-calculator-xi.vercel.app/mercari-fee-calculator.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Mercari charges sellers a flat 10% on item price plus buyer-paid shipping, and buyers 3.6%. Calculate exactly what you keep on every sale."}</script></head><body>
-<header><div class="nav"><a class="brand" href="index.html"><svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 6h20l16 16-20 20L6 26z" fill="#1d3557"/><circle cx="15" cy="15" r="4" fill="#f6f1e7"/><text x="27" y="36" font-size="19" font-weight="800" fill="#c0392b" font-family="Georgia,serif">%</text></svg>Seller Fee Receipts</a><nav><a href="index.html" class="">eBay fees</a><a href="ebay-fees-on-100-item.html" class="">$100 eBay fees</a><a href="shopify-fee-calculator.html" class="">Shopify fees</a><a href="poshmark-fee-calculator.html" class="">Poshmark fees</a><a href="mercari-fee-calculator.html" class="on">Mercari fees</a></nav></div></header>
+<header><div class="nav"><a class="brand" href="index.html"><span class="tagico">%</span>Seller Fee Shelf</a><nav><a href="index.html" class="">eBay fees</a><a href="ebay-fees-on-100-item.html" class="">$100 eBay fees</a><a href="shopify-fee-calculator.html" class="">Shopify fees</a><a href="poshmark-fee-calculator.html" class="">Poshmark fees</a><a href="mercari-fee-calculator.html" class="on">Mercari fees</a></nav></div></header>
 <main>
 <div class="hero"><div>
 <span class="kicker">Mercari seller fees</span><h1>Mercari Fee Calculator</h1>
@@ -17,7 +65,7 @@
 <p class="src">Rates checked December 15, 2026 against the official source: <a href="https://www.mercari.com/us/help_center/article/169" rel="noopener">Mercari Help — Fees on Mercari</a>. Unofficial calculator — not affiliated with the platform.</p>
 
 </div>
-<div class="receipt"><span class="stamp">MERCARI · 10%</span><h2>Fee receipt</h2>
+<div class="receipt"><span class="stamp">MERCARI · 10%</span><h2>Fee ledger</h2>
 <div class="row"><div><label for="price">Item price ($)</label><input id="price" type="number" min="0" step="0.01" value="40"></div><div><label for="ship">Buyer-paid shipping ($)</label><input id="ship" type="number" min="0" step="0.01" value="7"></div></div><label for="cost">Your item cost ($) — optional</label><input id="cost" type="number" min="0" step="0.01" value="15">
 <button type="button" onclick="calc()">Calculate my fees</button>
 <div class="out" id="out"></div>
@@ -32,6 +80,10 @@
 <h3>What does the buyer pay on top?</h3><p>Buyers pay a 3.6% Buyer Protection fee on the item price plus buyer-paid shipping. It does not come out of your earnings, but it does raise the buyer's total.</p></section>
 <section><h2 class="sec">Other marketplace fee calculators</h2><div class="cards"><a class="card" href="index.html"><h3>eBay fee calculator</h3><p>13.6% + $0.40 in most categories</p></a><a class="card" href="shopify-fee-calculator.html"><h3>Shopify fee calculator</h3><p>2.9% + 30¢ on the Basic plan</p></a><a class="card" href="poshmark-fee-calculator.html"><h3>Poshmark fee calculator</h3><p>$2.95 under $15, then 20%</p></a><a class="card" href="ebay-fees-on-100-item.html"><h3>eBay fees on a $100 item</h3><p>$14.00 in fees, you keep $86.00</p></a></div></section>
 </main>
-<footer><div class="in"><span>Unofficial fee calculators. Rates checked December 15, 2026; always confirm on the platform before pricing.</span>
-<a href="privacy.html">Privacy</a><a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a></div></footer>
+<footer><div class="wrap">
+<p>Unofficial fee calculators. Rates checked December 15, 2026; always confirm on the platform before pricing. <a href="privacy.html">Privacy</a> · <a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a></p>
+<p>More free seller tools from the same lab:</p>
+<div class="labs"><a href="https://tiktok-shop-fee-calculator.pages.dev/">TikTok Shop fees</a><a href="https://whatnot-fee-calculator-fawn.vercel.app/">Whatnot fees</a><a href="https://etsy-fee-calculator-six.vercel.app/">Etsy fees</a><a href="https://stripe-fee-calculator-six.vercel.app/">Stripe fees</a><a href="https://gravel-calculator-six.vercel.app/">Gravel calculator</a><a href="https://eu-epr-cost-calculator-azure.vercel.app/">EU EPR costs</a></div>
+<p><a href="https://auditlab.site/">GeoSeen AI Visibility Audit</a> — check whether ChatGPT and Perplexity mention your brand.</p>
+</div></footer>
 <script src="/assets/app.js"></script></body></html>
