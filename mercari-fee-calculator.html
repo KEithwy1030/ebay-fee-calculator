@@ -33,12 +33,13 @@ label{display:block;font-size:13px;font-weight:800;letter-spacing:.04em;text-tra
 input,select{width:100%;padding:13px 14px;border:2px solid var(--line);border-radius:8px;font:inherit;font-size:17px;font-weight:700;font-variant-numeric:tabular-nums;background:#fbfcfe;color:var(--ink)}
 input:focus,select:focus{outline:3px solid #cfe0ff;border-color:var(--cobalt)}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-button{width:100%;margin-top:18px;background:var(--cobalt);color:#fff;border:0;padding:15px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;border-radius:9px}
-button:hover{background:var(--cobalt-d)}
+button{width:100%;margin-top:18px;background:var(--tag);color:var(--ink);border:2px solid var(--ink);padding:15px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;border-radius:9px}
+button:hover{filter:brightness(.96)}
 .out{margin-top:18px;border-top:1px solid var(--line);padding-top:10px;font-variant-numeric:tabular-nums;font-size:16px}
 .out div{display:flex;justify-content:space-between;gap:16px;padding:6px 0;border-bottom:1px dashed var(--line)}
 .out .fee{color:var(--cobalt-d);font-weight:800}
-.out .keep{border-bottom:0;margin-top:4px;padding-top:10px;font-size:20px;font-weight:900}
+.out .keep{border-bottom:0;margin-top:10px;padding:12px 14px;background:var(--cobalt);color:#fff;border-radius:8px;font-size:20px;font-weight:900;align-items:center}
+.out .keep span:last-child{color:var(--tag);font-size:24px}
 section{margin-top:44px}
 h2.sec{font-size:24px;font-weight:900;letter-spacing:-.01em;margin:0 0 14px}
 table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-variant-numeric:tabular-nums}
