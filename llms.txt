@@ -13,3 +13,4 @@ Unofficial calculators with rates checked against official sources on December 1
 - eBay fees on a $1,000 item (/ebay-fees-on-1000-item.html): on a $1,000 total sale in most categories eBay takes $136.40 (13.6% = $136.00 plus $0.40 per order, effective 13.64%) and the seller keeps $863.60 before item cost and postage.
 - eBay fees on a $300 item (/ebay-fees-on-300-item.html): on a $300 total sale in most categories eBay takes $41.20 (13.6% = $40.80 plus $0.40 per order, effective 13.73%) and the seller keeps $258.80 before item cost and postage.
 - [eBay fees on a $150 sale](https://ebay-fee-calculator-xi.vercel.app/ebay-fees-on-150-item.html): $20.80 in most categories, you keep $129.20; sneakers at $150 or more pay 8% ($12.00).
+- [eBay fees on a $25 sale](https://ebay-fee-calculator-xi.vercel.app/ebay-fees-on-25-item.html): $3.80 in most categories (13.6% = $3.40 plus $0.40 per order, effective 15.20%), you keep $21.20 before item cost and postage.
